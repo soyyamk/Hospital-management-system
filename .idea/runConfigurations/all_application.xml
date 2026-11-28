@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="all application" type="CompoundRunConfigurationType">
+    <toRun name="AppointmentApplication" type="Application" />
+    <toRun name="EurekaServerApplication" type="Application" />
+    <toRun name="GatewayApplication" type="Application" />
+    <toRun name="MediaApplication" type="Application" />
+    <toRun name="PharmacyApplication" type="Application" />
+    <toRun name="ProfileMsApplication" type="Application" />
+    <toRun name="UserMsApplication" type="Application" />
+    <method v="2" />
+  </configuration>
+</component>
